@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website pertama</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <nav>
+      <h1>Website Porto<h1/>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="page2.html">Page 2</a></li>
+      </ul>
+    </nav>
+
+
+    <h1>Website Dion</h1>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Itaque, quis ullam! Necessitatibus voluptas saepe, provident, enim facilis ducimus eius praesentium nobis blanditiis excepturi aliquid earum reprehenderit placeat nostrum, aliquam magnam.</p>
+    <a href="https://www.youtube.com/">Klik saya..</a>
+    <a href="page2.html">Pergi ke halaman ke 2</a>
+    <img src="https://marketplace.canva.com/FIC7s/MAEJvuFIC7s/1/tl/canva-cute-british-shorthair-kitten--MAEJvuFIC7s.png" alt="Gambar kucing">
+    <img src="images/spiderman.jpg" alt="gambar spiderman">
+    <h2>My Skills</h2>
+    <ol>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JS</li>
+    </ol>
+    <h2>My Education & Experience</h2>
+    <ul>
+        <li>SDN 1 Bogor</li>
+        <li>SMPN 2 Bekasi</li>
+        <li>SMAN 3 Jakarta</li>
+        <li>Universitas Indonesia</li>
+    </ul>
+    <hr>
+    <table border="1">
+        <tr> 
+            <th>Nama</th>
+            <th>Deskripsi</th>
+        </tr>
+        <tr>
+            <td>Jaka</td>
+            <td>Adalah rekan saya selama SMA</td>
+        </tr>
+        <tr>
+            <td>Heru</td>
+            <td>Adalah rekan saya selama SMP</td>
+        </tr>
+    </table>
+    <footer>
+        <p>Copyright &copy; Dion Ahza 2026</p>
+    </footer>
+    
+</body>
+
+</html>
