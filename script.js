@@ -7,7 +7,7 @@ const observer = new IntersectionObserver(entries => {
 document.querySelectorAll('.reveal').forEach(s => observer.observe(s));
 
 // Typing effect
-const words = ['learning web development', 'building websites', 'writing HTML, CSS & JS'];
+const words = ['designing graphics', 'learning to code', 'building websites'];
 const typing = document.getElementById('typing');
 let w = 0, i = words[0].length, step = -1;
 function type() {
