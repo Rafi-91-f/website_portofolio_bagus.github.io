@@ -1,60 +1,29 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Website pertama</title>
-    <link rel="stylesheet" href="style.css">
-
-</head>
-<body>
-    <nav>
-      <h1>Website Porto<h1/>
-      <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="page2.html">Page 2</a></li>
-      </ul>
-    </nav>
-
-
-    <h1>Website Dion</h1>
-    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Itaque, quis ullam! Necessitatibus voluptas saepe, provident, enim facilis ducimus eius praesentium nobis blanditiis excepturi aliquid earum reprehenderit placeat nostrum, aliquam magnam.</p>
-    <a href="https://www.youtube.com/">Klik saya..</a>
-    <a href="page2.html">Pergi ke halaman ke 2</a>
-    <img src="https://marketplace.canva.com/FIC7s/MAEJvuFIC7s/1/tl/canva-cute-british-shorthair-kitten--MAEJvuFIC7s.png" alt="Gambar kucing">
-    <img src="images/spiderman.jpg" alt="gambar spiderman">
-    <h2>My Skills</h2>
-    <ol>
-        <li>HTML</li>
-        <li>CSS</li>
-        <li>JS</li>
-    </ol>
-    <h2>My Education & Experience</h2>
-    <ul>
-        <li>SDN 1 Bogor</li>
-        <li>SMPN 2 Bekasi</li>
-        <li>SMAN 3 Jakarta</li>
-        <li>Universitas Indonesia</li>
-    </ul>
-    <hr>
-    <table border="1">
-        <tr> 
-            <th>Nama</th>
-            <th>Deskripsi</th>
-        </tr>
-        <tr>
-            <td>Jaka</td>
-            <td>Adalah rekan saya selama SMA</td>
-        </tr>
-        <tr>
-            <td>Heru</td>
-            <td>Adalah rekan saya selama SMP</td>
-        </tr>
-    </table>
-    <footer>
-        <p>Copyright &copy; Dion Ahza 2026</p>
-    </footer>
-    
-</body>
-
-</html>
+:root{--bg:#0e1230;--card:#1a2050;--text:#eef0ff;--accent:#c6f432}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:100px}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.6 'Space Grotesk',system-ui,sans-serif}
+a{color:var(--accent)}
+nav{position:sticky;top:0;z-index:1;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;padding:14px 6%;background:var(--bg);border-bottom:1px solid var(--card)}
+nav a{text-decoration:none;margin-right:16px}
+main{max-width:900px;margin:auto;padding:0 24px}
+header{min-height:80vh;display:flex;flex-wrap:wrap-reverse;align-items:center;justify-content:space-between;gap:32px}
+h1{font-size:clamp(2.4rem,7vw,4.2rem);line-height:1.1;margin:0;max-width:9em}
+h2{font-size:2rem;color:var(--accent)}
+header>div{animation:rise 1s both}
+.role{font-size:1.3rem;min-height:2em}
+#typing{color:var(--accent);border-right:2px solid}
+.avatar{width:240px;height:240px;object-fit:cover;border-radius:50%;border:5px solid var(--accent);animation:float 4s ease-in-out infinite}
+.button{display:inline-block;padding:10px 24px;border-radius:30px;background:var(--accent);color:var(--bg);font-weight:700;text-decoration:none;transition:transform .2s}
+.button:hover{transform:scale(1.08)}
+section{padding:48px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+article{background:var(--card);padding:20px;border-radius:14px;transition:transform .25s}
+article:hover{transform:translateY(-8px)}
+ol{list-style:none;padding:0;border-left:3px solid var(--accent)}
+li{padding:10px 20px}
+footer{text-align:center;padding:24px}
+.js .reveal{opacity:0;transform:translateY(40px);transition:.8s}
+.js .reveal.show{opacity:1;transform:none}
+@keyframes rise{from{opacity:0;transform:translateY(30px)}}
+@keyframes float{50%{transform:translateY(-16px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
